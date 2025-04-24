@@ -12,8 +12,13 @@ EcoTrack is designed with scalability, modularity, and rapid iteration in mind.
 | Code        | Implementation details           | Microservices, Modular JS           |
 
 
-graph TD
-A[Mobile App (React Native)] --> B[API Gateway (Node.js)]
-B --> C[Database (MongoDB)]
-B --> D[AI Coach Engine]
-B --> E[News Aggregator]
+ 💻Technology Stack
+
+|Area     | Tool/Tech         | Rationale
+|---------|-------------------|--------------------------------------------|
+|Frontend | React Native      | Fast cross-platform builds                 |
+|Backend  | Node.js           | Lightweight & scalable                     |
+|Database | MongoDB           | Flexible, supports unstructured data       |
+|Hosting  | Railway + Vercel  | Easy deployment + CI/CD support            |
+|Analytics| Firebase/Mixpanel | Real-time insights for product decisions   |
+
